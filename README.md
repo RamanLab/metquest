@@ -1,5 +1,7 @@
-Welcome to MetQuest\'s documentation!
-=====================================
+MetQuest
+========
+
+[![Paper](https://img.shields.io/badge/Scientific_Reports-10.1038%2Fs41598--018--28007--7-2ea44f)](https://doi.org/10.1038/s41598-018-28007-7) [![Protocol](https://img.shields.io/badge/Protocol-Methods_Mol_Biol-b45309)](https://doi.org/10.1007/978-1-0716-5080-6_9) [![Project page](https://img.shields.io/badge/Project_page-ramanlab.github.io-ee2128)](https://ramanlab.github.io/software/metquest/)
 
 MetQuest is a dynamic programming based algorithm for identifying all
 possible pathways from metabolic networks between the source and the
@@ -8,9 +10,38 @@ reconstructions, set of seed, source and target metabolites and the
 pathway length cut-off. MetQuest is compatible with Python 3 and is
 OS-independent. An extensive documentation can be found [here](http://metquestdoc.readthedocs.io/).
 
-Citation 
+Citation
 ========
-Ravikrishnan, A., Nasre, M. & Raman, K. Enumerating all possible biosynthetic pathways in metabolic networks. *Sci. Rep.* **8**:9932 (2018).
+
+If you use MetQuest in your work, please cite:
+
+> Aarthi Ravikrishnan, Meghana Nasre, Karthik Raman (2018). Enumerating all possible biosynthetic pathways in metabolic networks. *Scientific Reports* **8**:9932. [doi:10.1038/s41598-018-28007-7](https://doi.org/10.1038/s41598-018-28007-7)
+
+```bibtex
+@article{Ravikrishnan2018Enumerating,
+  author  = {Aarthi Ravikrishnan and Meghana Nasre and Karthik Raman},
+  title   = {Enumerating all possible biosynthetic pathways in metabolic networks},
+  journal = {Scientific Reports},
+  year    = {2018},
+  volume  = {8},
+  pages   = {9932},
+  doi     = {10.1038/s41598-018-28007-7}
+}
+```
+
+**Step-by-step protocol.** A detailed walkthrough is published in *Methods in Molecular Biology*. If you followed it, please also cite:
+
+> Pratyay Sengupta, Sandhya Vasudevan, Karthik Raman (2026). Evaluating Metabolic Support in Pairwise Microbial Communities Using MetQuest. *Methods Mol Biol* **3006**:175–190. [doi:10.1007/978-1-0716-5080-6_9](https://doi.org/10.1007/978-1-0716-5080-6_9)
+
+The `MSI_Protocol/` folder contains the notebook and environment files for the protocol, and `MetQuest_tutorial_jupyter_notebook/` has a step-by-step tutorial.
+
+Learn more
+==========
+
+- **Project page:** [ramanlab.github.io/software/metquest](https://ramanlab.github.io/software/metquest/): an overview, how others have used it, and related publications
+- **Documentation:** https://metquestdoc.readthedocs.io/
+- **PyPI:** https://pypi.org/project/metquest/
+- **Lab:** [Computational Systems Biology Lab, IIT Madras](https://ramanlab.github.io/)
 
 Authors
 =======

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "MetQuest"
+type: software
+abstract: "Enumerate every biosynthetic pathway between source and target metabolites, in a single organism or across a whole microbial community."
+authors:
+  - given-names: "Aarthi"
+    family-names: "Ravikrishnan"
+  - given-names: "Meghana"
+    family-names: "Nasre"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/metquest"
+url: "https://ramanlab.github.io/software/metquest/"
+license: GPL-2.0-or-later
+preferred-citation:
+  type: article
+  title: "Enumerating all possible biosynthetic pathways in metabolic networks"
+  authors:
+    - given-names: "Aarthi"
+      family-names: "Ravikrishnan"
+    - given-names: "Meghana"
+      family-names: "Nasre"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "Scientific Reports"
+  year: 2018
+  volume: "8"
+  start: "9932"
+  doi: "10.1038/s41598-018-28007-7"
+
